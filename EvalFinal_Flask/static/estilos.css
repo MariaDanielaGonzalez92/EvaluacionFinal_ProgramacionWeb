@@ -1,0 +1,85 @@
+/* Configuración general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Menú principal */
+.main-wrapper {
+    text-align: center;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column; /* Orden de los botones (uno sobre otro) */
+    gap: 20px;
+    width: 300px;
+    margin-top: 20px;
+}
+
+.btn-menu {
+    width: 100%;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-fucsia { background-color: #ff00ff; }
+.btn-turquesa { background-color: #40e0d0; }
+
+/* Apariencia de los ejercicios 1 y 2 */
+.box-ejercicio {
+    border: 2px solid #ccc;
+    padding: 30px;
+    width: 400px;
+    background-color: #ffffff;
+    text-align: center; 
+}
+
+.fila {
+    margin-bottom: 15px;
+}
+
+.fila label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.fila input {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center; 
+}
+
+/* Botones azules para los ejercicios */
+.btn-azul {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 20px auto;
+    display: inline-block;
+}
+
+/* Resultados */
+.resultado-caja {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <div class="box-ejercicio">
+        <h1>Ejercicio 1</h1>
+        <form method="POST">
+            <div class="fila">
+                <label>Nombre:</label>
+                <input type="text" name="nombre" required>
+            </div>
+            <div class="fila">
+                <label>Edad:</label>
+                <input type="number" name="edad" required>
+            </div>
+            <div class="fila">
+                <label>Cantidad de tarros:</label>
+                <input type="number" name="cantidad" required>
+            </div>
+            <button type="submit" class="btn-azul">Calcular</button>
+        </form>
+
+        {% if nombre %}
+        <div class="resultado-caja">
+            <p>Nombre del cliente: {{ nombre }}</p>
+            <p>Total sin descuento: {{ total_sin }}</p>
+            <p>El descuento es: {{ monto_desc }}</p>
+            <p>Total a pagar es: {{ total_con }}</p>
+        </div>
+        {% endif %}
+        <br><a href="/">Volver al menú</a>
+    </div>
+</body>
+</html>
